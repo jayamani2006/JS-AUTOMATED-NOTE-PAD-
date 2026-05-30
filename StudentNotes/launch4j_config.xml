@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Launch4j Config — wraps the fat JAR into JSNotePad.exe
+  Download Launch4j free: https://launch4j.sourceforge.net
+  Steps:
+    1. Open Launch4j
+    2. File > Open Config > select this XML
+    3. Click the gear icon (Build wrapper)
+    4. Output: dist\JSNotePad.exe
+-->
+<launch4jConfig>
+  <dontWrapJar>false</dontWrapJar>
+  <headerType>gui</headerType>
+  <jar>target\StudentNotes-1.0-SNAPSHOT.jar</jar>
+  <outfile>dist\JSNotePad.exe</outfile>
+  <errTitle>JS NotePad</errTitle>
+  <cmdLine></cmdLine>
+  <chdir>.</chdir>
+  <priority>normal</priority>
+  <downloadUrl>https://adoptium.net</downloadUrl>
+  <supportUrl>mailto:jssofttoolproducts@gmail.com</supportUrl>
+  <stayAlive>false</stayAlive>
+  <restartOnCrash>false</restartOnCrash>
+  <manifest></manifest>
+  <icon>logo.ico</icon>
+  <jre>
+    <path></path>
+    <requiresJdk>false</requiresJdk>
+    <is64Bit>true</is64Bit>
+    <minVersion>17</minVersion>
+    <maxVersion></maxVersion>
+    <jdkPreference>preferJre</jdkPreference>
+    <runtimeBits>64/32</runtimeBits>
+  </jre>
+  <versionInfo>
+    <fileVersion>1.0.0.0</fileVersion>
+    <txtFileVersion>1.0.0</txtFileVersion>
+    <fileDescription>JS NotePad</fileDescription>
+    <copyright>© 2026 JS SoftTools. All rights reserved.</copyright>
+    <productVersion>1.0.0.0</productVersion>
+    <txtProductVersion>1.0.0</txtProductVersion>
+    <productName>JS NotePad</productName>
+    <companyName>JS SoftTools</companyName>
+    <internalName>JSNotePad</internalName>
+    <originalFilename>JSNotePad.exe</originalFilename>
+  </versionInfo>
+</launch4jConfig>

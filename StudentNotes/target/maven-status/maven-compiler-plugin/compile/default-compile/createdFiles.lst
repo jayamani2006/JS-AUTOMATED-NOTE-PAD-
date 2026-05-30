@@ -1,0 +1,11 @@
+com\studentnotes\clipboard\ClipboardListener$ClipboardCallback.class
+com\studentnotes\clipboard\ClipboardListener.class
+com\studentnotes\editor\EditorPane$1.class
+com\studentnotes\Main.class
+com\studentnotes\model\Course.class
+com\studentnotes\model\Note.class
+com\studentnotes\storage\StorageManager$LocalDateTimeAdapter.class
+com\studentnotes\editor\EditorPane.class
+com\studentnotes\ui\MainWindow.class
+com\studentnotes\editor\EditorTemplate.class
+com\studentnotes\storage\StorageManager.class
